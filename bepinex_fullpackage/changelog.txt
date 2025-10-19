@@ -1,0 +1,5 @@
+2 changes since v6.0.0-pre.2
+
+Changelog (excluding merge commits):
+* (5a32424) [thegu5] Bump Cpp2IL (#967)
+* (ba3fac9) [aldelaro5] Upgrade MonoMod to 22.7.31.1 to fix old mono preloader crashes (#973)
